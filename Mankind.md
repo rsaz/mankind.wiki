@@ -7,3 +7,4 @@ Welcome to the mankind wiki!
 
 ![FBiDev - Art Reference](https://i.pinimg.com/originals/e0/78/0e/e0780e52fd9e5991ea130f8918f9d989.jpg)
 ![Alucal](https://img.ibxk.com.br/2018/04/11/moonlighter-11195602298506.jpg)
+![Alucal](https://assets.rockpapershotgun.com/images/2018/11/ss_0c1f758509543c99ec3b92fa653deda23b9fc366.jpg)
